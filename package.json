@@ -6,7 +6,7 @@
   "license": "MIT",
   "engines": { "node": ">=18" },
   "scripts": {
-    "postinstall": "npm --prefix chaincode install --no-audit --no-fund",
+    "postinstall": "cd chaincode && npm ci --no-audit --no-fund",
     "test": "node --test test/contracts.test.js",
     "demo": "node gateway/server.js --simulator",
     "network:up": "node network/net.js up",
