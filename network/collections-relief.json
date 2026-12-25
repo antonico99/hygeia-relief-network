@@ -1,0 +1,8 @@
+[
+  { "name": "residentIdentity", "policy": "OR('GovernmentMSP.member')", "requiredPeerCount": 0, "maxPeerCount": 1, "blockToLive": 0, "memberOnlyRead": true, "memberOnlyWrite": true,
+    "endorsementPolicy": { "signaturePolicy": "OR('GovernmentMSP.peer')" } },
+  { "name": "residentMedical", "policy": "OR('MedicalMSP.member')", "requiredPeerCount": 0, "maxPeerCount": 1, "blockToLive": 0, "memberOnlyRead": true, "memberOnlyWrite": false,
+    "endorsementPolicy": { "signaturePolicy": "OR('MedicalMSP.peer')" } },
+  { "name": "rescueLocation", "policy": "OR('TelecomMSP.member','GovernmentMSP.member','NgoMSP.member')", "requiredPeerCount": 0, "maxPeerCount": 3, "blockToLive": 0, "memberOnlyRead": true, "memberOnlyWrite": true,
+    "endorsementPolicy": { "signaturePolicy": "OR('TelecomMSP.peer')" } }
+]

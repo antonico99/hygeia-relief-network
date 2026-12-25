@@ -1,0 +1,27 @@
+{
+  "name": "hygeia-relief-network",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototype of the Hygeia disaster relief architecture on Hyperledger Fabric",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "postinstall": "npm --prefix chaincode install --no-audit --no-fund",
+    "test": "node --test test/contracts.test.js",
+    "demo": "node gateway/server.js --simulator",
+    "network:up": "node network/net.js up",
+    "network:down": "node network/net.js down",
+    "network:status": "node network/net.js status",
+    "start": "node gateway/server.js",
+    "scenario": "node scenario/run.js",
+    "bench": "node bench/bench.js",
+    "test:network": "node test/network.test.js",
+    "build:web": "node web/build.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.12.0",
+    "@hyperledger/fabric-gateway": "1.13.0",
+    "@hyperledger/fabric-protos": "^0.3.0"
+  },
+  "devDependencies": { "buffer": "^6.0.3", "esbuild": "^0.25.0" }
+}

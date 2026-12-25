@@ -1,0 +1,11 @@
+{
+  "name": "hygeia-chaincode",
+  "version": "1.0.0",
+  "description": "Hygeia smart contracts: disaster relief and HYGA investment",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "fabric-chaincode-node server" },
+  "dependencies": { "fabric-contract-api": "2.5.8", "fabric-shim": "2.5.8" }
+}

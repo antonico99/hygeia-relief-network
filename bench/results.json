@@ -1,0 +1,148 @@
+{
+  "measuredAt": "2026-12-25T03:09:29.155Z",
+  "seconds": 15,
+  "machine": {
+    "cpus": 2,
+    "memoryGb": 8
+  },
+  "network": {
+    "peers": 9,
+    "orderers": 3,
+    "fabric": "2.5.12",
+    "blockTimeoutMs": 300
+  },
+  "results": [
+    {
+      "name": "Independent transactions",
+      "kind": "write",
+      "clients": 1,
+      "perSecond": 2.9,
+      "p50": 347,
+      "p95": 366,
+      "completed": 44,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Independent transactions",
+      "kind": "write",
+      "clients": 10,
+      "perSecond": 19.9,
+      "p50": 504,
+      "p95": 578,
+      "completed": 300,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Independent transactions",
+      "kind": "write",
+      "clients": 25,
+      "perSecond": 34.1,
+      "p50": 721,
+      "p95": 944,
+      "completed": 525,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Independent transactions",
+      "kind": "write",
+      "clients": 50,
+      "perSecond": 39.7,
+      "p50": 1220,
+      "p95": 1750,
+      "completed": 621,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Independent transactions",
+      "kind": "write",
+      "clients": 100,
+      "perSecond": 44.1,
+      "p50": 2165,
+      "p95": 3106,
+      "completed": 705,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Many sites order the same stock",
+      "kind": "orders",
+      "clients": 10,
+      "perSecond": 19.5,
+      "p50": 515,
+      "p95": 559,
+      "completed": 300,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Many sites order the same stock",
+      "kind": "orders",
+      "clients": 50,
+      "perSecond": 39.9,
+      "p50": 1235,
+      "p95": 1628,
+      "completed": 615,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "One supplier dispatches in parallel",
+      "kind": "dispatch",
+      "clients": 1,
+      "perSecond": 2.9,
+      "p50": 341,
+      "p95": 356,
+      "completed": 44,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "One supplier dispatches in parallel",
+      "kind": "dispatch",
+      "clients": 5,
+      "perSecond": 2.5,
+      "p50": 369,
+      "p95": 15666,
+      "completed": 45,
+      "errors": 0,
+      "retries": 79
+    },
+    {
+      "name": "One supplier dispatches in parallel",
+      "kind": "dispatch",
+      "clients": 10,
+      "perSecond": 2.4,
+      "p50": 416,
+      "p95": 18259,
+      "completed": 48,
+      "errors": 0,
+      "retries": 178
+    },
+    {
+      "name": "Reads",
+      "kind": "read",
+      "clients": 10,
+      "perSecond": 445.7,
+      "p50": 20,
+      "p95": 42,
+      "completed": 6689,
+      "errors": 0,
+      "retries": 0
+    },
+    {
+      "name": "Reads",
+      "kind": "read",
+      "clients": 50,
+      "perSecond": 647.3,
+      "p50": 75,
+      "p95": 123,
+      "completed": 9715,
+      "errors": 0,
+      "retries": 0
+    }
+  ]
+}
